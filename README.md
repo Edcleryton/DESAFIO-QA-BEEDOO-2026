@@ -374,9 +374,8 @@ A planilha contém 3 abas:
 ## 🤖 Uso de IA
 
 Durante este desafio, utilizei o **Claude (Anthropic)** como apoio à estruturação da documentação:
-- Geração de templates para README e planilha de testes
-- Sugestão inicial de cenários de teste
-- Formatação e organização dos artefatos
+- Geração de templates para README 
+- Sugestão de cenários de teste extras 
 
 O **raciocínio analítico, exploração real da aplicação, identificação dos bugs, análise via DevTools e definição de severidades** foram realizados por mim com base na interação direta com o sistema.
 
